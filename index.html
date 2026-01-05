@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration form</title>
+</head>
+
+<body>
+  <center>
+    <table width="700" cellpadding="12" cellspacing="0" border="0" bgcolor="#ffffff" style="border-collapse:collapse;">
+      <tr>
+        <td align="center">
+
+          <table width="100%" cellpadding="8" cellspacing="0" bgcolor="#0b66a3">
+            <tr>
+              <td align="left">
+                <font color="white" face="Arial" size="5"><b>Sign Up</b></font>
+              </td>
+              <td align="right">
+                <font color="white" face="Arial" size="2">Create your account — quick &amp; simple</font>
+              </td>
+            </tr>
+          </table>
+
+          <br>
+
+          <table width="95%" cellpadding="10" cellspacing="0" border="1" bordercolor="#dde7f3" bgcolor="#fbfdff">
+            <tr>
+              <td>
+                <form action="#" method="post" name="signupForm" autocomplete="on"></form>
+                <table width="100%" cellpadding="6" cellspacing="0" border="0">
+                  <tr>
+                    <td width="50%" valign="top">
+                      <font face="Verdana" size="2"><b>First name</b></font><br>
+                      <input type="text" name="firstName" placeholder="First Name" required maxlength="30" size="25" />
+                    </td>
+                    <td width="50%" valign="top">
+                      <font face="Verdana" size="2"><b>Last name</b></font><br>
+                      <input type="text" name="lastName" placeholder="Last Name" required maxlength="30" size="25" />
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td colspan="2" valign="top">
+                      <font face="Verdana" size="2"><b>Email address</b></font><br>
+                      <input type="email" name="email" placeholder="abcd@example.com" required size="65" />
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td valign="top">
+                      <font face="Verdana" size="2"><b>Phone</b></font><br>
+                      <input type="tel" name="phone" placeholder="0123-1234567" pattern="[0-9\-+ ]{7,20}" size="25" />
+                    </td>
+                    <td valign="top">
+                      <font face="Verdana" size="2"><b>Date of birth</b></font><br>
+                      <input type="date" name="dob" />
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td colspan="2">
+                      <font face="Verdana" size="2"><b>Gender</b></font><br>
+                      <input type="radio" name="gender" value="male" id="gA" checked /> <label for="gA">Male</label>
+                      &nbsp;&nbsp;
+                      <input type="radio" name="gender" value="female" id="gB" /> <label for="gB">Female</label>
+                      &nbsp;&nbsp;
+                      <input type="radio" name="gender" value="other" id="gC" /> <label for="gC">Other</label>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td colspan="2" valign="top">
+                      <font face="Verdana" size="2"><b>Create password</b></font><br>
+                      <input type="password" name="password" placeholder="At least 10 strong characters" required
+                        minlength="8" size="65" />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td colspan="2" valign="top">
+                      <font face="Verdana" size="2"><b>Short bio</b></font><br>
+                      <textarea name="bio" cols="70" rows="4" maxlength="300"
+                        placeholder="Tell us a little about yourself..."></textarea>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td width="50%" valign="top">
+                      <font face="Verdana" size="2"><b>Department</b></font><br>
+                      <select name="dept" size="1">
+                        <option value="dev">Development</option>
+                        <option value="design">Design</option>
+                        <option value="qa">QA</option>
+                        <option value="other">Other</option>
+                      </select>
+                    </td>
+
+                    <td width="50%" valign="top">
+                      <font face="Verdana" size="2"><b>Experience level</b></font><br>
+                      <select name="exp l" size="1">
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate" selected>Intermediate</option>
+                        <option value="expert">Expert</option>
+                      </select>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td colspan="2">
+                      <input type="checkbox" name="newsletter" id="nl" checked /> <label for="nl">Subscribe to
+                        newsletter</label>
+                      &nbsp;&nbsp;&nbsp;
+                      <input type="checkbox" name="terms" id="t1" required /> <label for="t1">I accept the <a
+                          href="#">terms &amp; conditions</a></label>
+                    </td>
+
+                  <tr>
+                    <td colspan="2" align="center">
+
+                      <input type="submit" value="Create Account" title="Create your account" />
+                      &nbsp;&nbsp;
+                      <input type="reset" value="Reset" />
+                      &nbsp;&nbsp;
+                      <input type="button" value="Help" onclick="alert('Need help? Contact support@example.com')" />
+
+                    </td>
+                  </tr>
+
+                </table>
+
+                </form>
+
+              </td>
+            </tr>
+          </table>
+
+          <br>
+          <font face="Arial" size="2" color="#4d5b6b">Already have an account? <a href="#">Sign in</a></font>
+          <br><br>
+
+          <table width="100%" cellpadding="6" cellspacing="0" border="0">
+            <tr>
+              <td align="center">
+                <font face="Tahoma" size="1" color="#98a9bc">This form is styled using HTML attributes only (no CSS
+                  files or inline styles).</font>
+              </td>
+            </tr>
+          </table>
+
+        </td>
+      </tr>
+    </table>
+  </center>
+
+
+</body>
+
+</html>
